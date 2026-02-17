@@ -1,1 +1,1 @@
-new content to add in branch2
+adding to abc file for merge conflict on branch 2 in same file
