@@ -1,1 +1,1 @@
-changing for 3 branches in same file for branch1
+adding to abc file for merge conflict on branch 2 in same file
