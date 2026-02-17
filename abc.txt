@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 line1 from main
 line1 from main
+=======
+adding content to file
+add something new
+>>>>>>> feature1
