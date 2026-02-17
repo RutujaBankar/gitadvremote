@@ -1,1 +1,2 @@
-adding content to file
+changing for 3 branches in same file for branch1
+line adding to try reset
