@@ -1,1 +1,2 @@
 adding to abc file for merge conflict on branch 2 in same file
+adding lione to try reset on branch2
