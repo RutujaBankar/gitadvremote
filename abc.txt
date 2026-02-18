@@ -3,3 +3,4 @@ adding lione to try reset on branch2
 changing for 3 branches in same file for branch1
 line adding to try reset
 new commit for revert
+master change to rebase
