@@ -1,2 +1,2 @@
-adding to abc file for merge conflict on branch 2 in same file
-adding new line
+changing for 3 branches in same file for branch1
+line adding to try reset
